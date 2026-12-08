@@ -12,7 +12,7 @@
         "@unocss/reset": "^66.10.5",
         "astro": "6.4.8",
         "hast-util-select": "^6.0.4",
-        "linkpeek": "^3.6.4",
+        "linkpeek": "^3.6.5",
         "pagefind": "^1.5.2",
         "unocss": "^66.10.5",
       },
@@ -593,7 +593,7 @@
 
     "jsonc-parser": ["jsonc-parser@3.3.1", "https://registry.npmmirror.com/jsonc-parser/-/jsonc-parser-3.3.1.tgz", {}, "sha512-HUgH65KyejrUFPvHFPbqOY0rsFip3Bo5wb4ngvdi1EpCYWUQDC5V+Y7mZws+DLkr4M//zQJoanu1SP+87Dv1oQ=="],
 
-    "linkpeek": ["linkpeek@3.6.4", "", { "dependencies": { "htmlparser2": "^12.0.0" }, "bin": { "linkpeek": "dist/cli.js" } }, "sha512-G6ZxEAmpE4+GiGeWlHE+9z7Nz1ajBrjwpb64Y6fhxJSiUP76ALN4K218XKGFpCQ3s5sByDVFXL7/ENa9xs/D6A=="],
+    "linkpeek": ["linkpeek@3.6.5", "", { "dependencies": { "htmlparser2": "^12.0.0" }, "bin": { "linkpeek": "dist/cli.js" } }, "sha512-hr43RX5BEiWk8IWhRqASG+GkNzfAYWVNVO9IgsNEH30uRkOcZl0z0M9AXtCTjf4cNxTx573G6T+V1Atlgnoahw=="],
 
     "longest-streak": ["longest-streak@3.1.0", "https://registry.npmmirror.com/longest-streak/-/longest-streak-3.1.0.tgz", {}, "sha512-9Ri+o0JYgehTaVBBDoMqIl8GXtbWg711O3srftcHhZ0dqnETqLaoIK0x17fUw9rFSlK/0NlsKe0Ahhyl5pXE2g=="],
 

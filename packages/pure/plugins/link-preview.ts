@@ -39,7 +39,8 @@ async function safePreview(url: string) {
   try {
     const cached = cache.get(url)
     if (cached) return cached
-    const result = await preview(url)
+    // Builds can afford a larger head budget than linkpeek's 30 KB default; reading still stops at </head>.
+    const result = await preview(url, { maxBytes: 200_000 })
     if (result.statusCode < 200 || result.statusCode > 299)
       throw new Error(formatError(`Failed to fetch ${url}`, `Error ${result.statusCode}`))
     cache.set(url, result)
