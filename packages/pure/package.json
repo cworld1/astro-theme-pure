@@ -44,7 +44,7 @@
     "@unocss/reset": "^66.10.5",
     "astro": "6.4.8",
     "hast-util-select": "^6.0.4",
-    "node-html-parser": "^7.1.0",
+    "linkpeek": "^3.6.4",
     "pagefind": "^1.5.2",
     "unocss": "^66.10.5"
   }
